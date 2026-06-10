@@ -1,0 +1,25 @@
+    body{
+       background-color: rgb(245, 119, 217);
+font-family: Arial, Helvetica, sans-serif;/*fonte do meu texto*/
+  h1{
+    color: black;/* cor do meu h1*/
+    text-align: center;/*centralizando o meu titulo*/
+     
+    text-shadow: 0px 0px 10px;/* efeito neon*/
+  }
+    p{
+     color: black;/* cor do texto*/
+     font-size: 16x; /*tamanho da fonte*/
+     width: 20s%;/* larguea do paragrafo*/
+     margin: 20px auto;
+    }  
+     img{
+        height: auto;/* mantem proporção da imagem*/
+        width: 35%;/*define largura*/
+        max-width: 400%;/*limita tamanho maximo*/
+        border-radius: 10px;/*bordas arredondadas*/
+     }
+
+    }
+
+
